@@ -1,11 +1,11 @@
 #!/bin/bash
 
-#########################
+##########################
 # Author: Aditya
 # Date: 21-05-2026
 # Version: v1
 # This script will report aws resource usage
-#########################
+##########################
 
 set -x
 
